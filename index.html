@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Bunsugi Cloud Service Status</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🟢</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔴</text></svg>">
 <meta http-equiv="refresh" content="300">
 <style>
 * {
@@ -247,7 +247,7 @@ h1 {
     <div id="banner" class="banner"></div>
     <ul class="service-list" id="service-list"></ul>
     <div class="footer">
-      <span id="footer-text"></span>: 2026-12-09 00:15:36 (JST)<br>
+      <span id="footer-text"></span>: 2026-12-09 00:20:45 (JST)<br>
       <span id="footer-note"></span>
     </div>
   </div>
@@ -275,8 +275,8 @@ h1 {
   </button>
 </div>
 <script>
-const allHealthy = true;
-const services = [{"name": "Outlook / Microsoft 365", "status": "ok", "url": "https://status.office365.com/"}, {"name": "BLEND", "status": "ok", "url": "https://status.motivationworks.co.jp/"}, {"name": "ロイロノート", "status": "ok", "url": "https://status.loilonote.app/ja"}, {"name": "Canva", "status": "ok", "url": "https://www.canvastatus.com/"}, {"name": "Zoom", "status": "ok", "url": "https://www.zoomstatus.com/"}, {"name": "L-Gate", "status": "ok", "url": "https://l-gate-status.info/"}];
+const allHealthy = false;
+const services = [{"name": "Outlook / Microsoft 365", "status": "ok", "url": "https://status.office365.com/"}, {"name": "BLEND", "status": "error", "url": "https://status.motivationworks.co.jp/"}, {"name": "ロイロノート", "status": "ok", "url": "https://status.loilonote.app/ja"}, {"name": "Canva", "status": "ok", "url": "https://www.canvastatus.com/"}, {"name": "Zoom", "status": "ok", "url": "https://www.zoomstatus.com/"}, {"name": "L-Gate", "status": "ok", "url": "https://l-gate-status.info/"}];
 const weather = {"available": true, "icon": "🌦️", "ja": "弱い霧雨", "en": "Light drizzle", "temp": "11.6°C", "precip": "98%"};
 let currentLang = "ja";
 
